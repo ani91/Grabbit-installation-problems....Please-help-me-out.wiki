@@ -45,7 +45,7 @@ Enter path to your Grabbit Configuration file
 : command not found29:
 ~~~~~~~~~~~Jobs kicked off ~~~~~~~~~~~~~
 
-~~~~~Client configuration : http://t1-author.fcc.ca:4502 admin iosT1@2014 Config: /CQt5/author/crx-quickstart/Grabbit/config.json~~~~~
+~~~~~Client configuration : http://localhost:4502 admin password Config: /CQt5/author/crx-quickstart/Grabbit/config.json~~~~~
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Enter Job Id or "all" to get job status or enter 'q' to quit: all
@@ -53,4 +53,4 @@ Enter Job Id or "all" to get job status or enter 'q' to quit: all
 
 
 
-Can anyone help me out from this???
+**Can anyone help me out from this???**
