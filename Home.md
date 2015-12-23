@@ -1,9 +1,9 @@
-Welcome to the Grabbit-installation-problems....Please-help-me-out wiki!
+**Welcome to the Grabbit-installation-problems....Please-help-me-out wiki!**
 
-Can you please give a brief description how to run this Grabbit tool in AEM 5.6? I am briefing the steps which i have done and faced the problem.
-a) First I have installed Fragment Bundle through package manager
-b)Then tried to install the protocol buffer but failed because don't know how to install in Linux 2.6
-c)Then run the grabbit.sh using the json file but found the below error.
+**Can you please give a brief description how to run this Grabbit tool in AEM 5.6? I am briefing the steps which i have done and faced the problem.**
+**a) First I have installed Fragment Bundle through package manager**
+**b)Then tried to install the protocol buffer but failed because don't know how to install in Linux 2.6**
+**c)Then run the grabbit.sh using the json file but found the below error.**
 
 [cqtier5admin@fccvml216 grabbit-3.0.5]$ ./grabbit.sh
 Enter Client [http(s)://server:port] to initiate Grabbit request
@@ -18,7 +18,7 @@ admin
 Enter path to your Grabbit Configuration file
 /CQt5/author/crx-quickstart/Grabbit/config.json
 * About to connect() to localhost port 4502 (#0)
-*   Trying 10.2.7.214... connected
+*   Trying 10.3.7.219... connected
 * Connected to localhost (10.3.7.219) port 4502 (#0)
 * Server auth using Basic with user 'admin'
 > PUT /grabbit/job HTTP/1.1
